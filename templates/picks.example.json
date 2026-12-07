@@ -1,0 +1,67 @@
+[
+ {
+  "name": "tradever_19",
+  "start": 62,
+  "end": 65,
+  "start_s": 483.0,
+  "end_s": 506.0,
+  "hook": "Only 9 in 100 prop accounts pass",
+  "title": "Only 9 out of 100 prop firm accounts pass",
+  "description": "A 2025 study: out of 100 prop accounts, about 9 pass and 4 get funded. But a profitable trader passes far more.",
+  "first_frame": "talking",
+  "hook_type": "number",
+  "rubric": {
+   "hook": 5,
+   "first_value_s": 3.0,
+   "emotion": 3,
+   "payoff": 3,
+   "ending": 2,
+   "total": 14,
+   "hook_type": "number",
+   "emotion_tag": "surprise",
+   "ending_type": "payoff"
+  },
+  "hashtags": ["#ad", "#tradever", "#propfirm", "#fundedtrader", "#futurestrading", "#daytrading", "#trading"],
+  "style": {
+   "cap_size": 86,
+   "cap_color": "00E5FF",
+   "cap_group": 3,
+   "cap_case": "upper",
+   "hook_size": 60,
+   "hook_box": true,
+   "hook_secs": 3.5,
+   "zoom": 1.12,
+   "gap": 0.7,
+   "max_static": 3.0,
+   "num_callout": true,
+   "logo": "C:/Users/you/campaigns/tradever/logo_crop.png",
+   "logo_w": 380
+  }
+ },
+ {
+  "name": "dom_02",
+  "start": 140,
+  "end": 151,
+  "hook": "He was NOT ready for this",
+  "title": "Dasgasd3m gets jumped in GTA 6",
+  "description": "Live on kick.com/dasgasd3m. Sponsored by RUCKUS.",
+  "first_frame": "action",
+  "hook_type": "reaction",
+  "hashtags": ["#dasgasdom3", "#gta6", "#gaming", "#Sponsored"],
+  "style": {
+   "layout": "split",
+   "cam_rect": [1460, 40, 420, 300],
+   "game_rect": [0, 120, 1920, 960],
+   "cap_size": 72,
+   "cap_color": "66FF00",
+   "cap_group": 2,
+   "cap_case": "upper",
+   "hook_size": 66,
+   "hook_box": false,
+   "hook_secs": 2.5,
+   "zoom": 1.08,
+   "gap": 1.0,
+   "censor": true
+  }
+ }
+]

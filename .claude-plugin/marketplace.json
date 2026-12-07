@@ -1,0 +1,11 @@
+{
+  "name": "clip-campaigns",
+  "owner": { "name": "paolo0400" },
+  "plugins": [
+    {
+      "name": "clip-campaigns",
+      "source": "./",
+      "description": "Run paid TikTok clipping campaigns end to end with Claude."
+    }
+  ]
+}

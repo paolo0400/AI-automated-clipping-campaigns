@@ -1,0 +1,22 @@
+# your settings (account names, home network)
+.clip-campaigns.env
+config.env
+
+# clips, footage and run data never go in the repo
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.wav
+*.m4a
+_experiments/
+experiments.csv
+best_style.json
+tiktok_seen.txt
+*.rows.json
+*.log
+
+# python / macOS
+__pycache__/
+*.pyc
+.DS_Store

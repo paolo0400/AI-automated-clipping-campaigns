@@ -1,0 +1,33 @@
+{
+ "folder": "~/Desktop/Campaign Clips/Trading/S9 Trades",
+ "account": "your_trading_handle",
+ "campaign": "S9 Trades Clips",
+ "header": "S9 TRADES CLIPS CAMPAIGN ($1.50 per 1K TikTok views)",
+ "emoji": "👀",
+ "caption_tail": "Full video on their YouTube. @s9trades",
+ "required": [
+  "Tag @S9trades in the caption (pick the verified account from TikTok's suggestion list so it becomes a real tag)",
+  "Likes visible on the post",
+  "Keep the post up for at least 30 days"
+ ],
+ "after": [
+  "Submit the TikTok link in Content Rewards within 30 minutes of the post going live",
+  "Don't submit the same post to two campaigns"
+ ],
+ "clips": [
+  {
+   "file": "s9_10.mp4",
+   "source_title": "S9 Trades - full episode title",
+   "source_url": "https://www.youtube.com/watch?v=XXXXXXXXXXX",
+   "pick": {
+    "hook": "He makes this every week",
+    "title": "He makes this every week trading",
+    "description": "S9 Trades shows a $15K week and says it's all about risk management.",
+    "hook_type": "number",
+    "hashtags": ["#s9trades", "#trading", "#daytrading", "#stockmarket", "#financetok", "#fyp"],
+    "style": {"cap_size": 86, "cap_color": "00E5FF", "cap_group": 3, "cap_case": "upper", "hook_size": 60,
+              "hook_box": true, "hook_secs": 3, "zoom": 1.12, "gap": 0.7}
+   }
+  }
+ ]
+}

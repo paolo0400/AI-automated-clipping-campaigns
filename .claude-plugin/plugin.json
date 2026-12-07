@@ -1,0 +1,11 @@
+{
+  "name": "clip-campaigns",
+  "displayName": "Clip Campaigns",
+  "version": "0.1.0",
+  "description": "Run paid TikTok clipping campaigns end to end: find Content Rewards campaigns, make clips on a Windows GPU worker, post to your trading and gaming accounts, submit within 30 minutes, and evolve the style that gets views.",
+  "author": { "name": "paolo0400", "url": "https://github.com/paolo0400" },
+  "homepage": "https://github.com/paolo0400/AI-automated-clipping-campaigns",
+  "repository": "https://github.com/paolo0400/AI-automated-clipping-campaigns",
+  "license": "MIT",
+  "keywords": ["clipping", "tiktok", "content-rewards", "whop", "shorts", "automation", "clipper"]
+}
